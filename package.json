@@ -1,0 +1,63 @@
+{
+  "name": "@sangmin4208/api-client",
+  "version": "1.0.1",
+  "description": "Type-safe API client with Zod validation and automatic retry",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "private": false,
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "package.json"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sangmin4208/api-client.git"
+  },
+  "homepage": "https://github.com/sangmin4208/api-client#readme",
+  "bugs": {
+    "url": "https://github.com/sangmin4208/api-client/issues"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "bun test",
+    "prepublishOnly": "bun run build",
+    "format": "prettier --write .",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "api",
+    "client",
+    "typescript",
+    "zod",
+    "axios",
+    "http",
+    "rest",
+    "validation",
+    "type-safe",
+    "retry",
+    "interceptor"
+  ],
+  "author": {
+    "name": "이상민",
+    "email": "sangmin4208@gmail.com"
+  },
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "prettier": "^3.6.2",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.11.0",
+    "zod": "^4.1.5"
+  }
+}
